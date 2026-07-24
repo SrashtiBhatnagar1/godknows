@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.PathVariable;
         name = "auth-service",
         url = "http://localhost:8080"
 )
-public interface AuthClient {
+public interface  AuthClient {
 
     @GetMapping("/api/auth/user/{email}")
     UserDTO getUserByEmail(
